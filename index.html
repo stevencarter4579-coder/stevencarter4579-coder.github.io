@@ -201,7 +201,7 @@ main section { padding-block: 3.5rem 0; display: grid; gap: 1.75rem; scroll-marg
 .company-head { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 0.25rem 1rem; align-items: baseline; padding-bottom: 1rem; border-bottom: 1px solid var(--line); }
 .company-head h3 { font-size: var(--step-1); font-weight: 700; }
 .company-head .where { color: var(--muted); font-size: var(--step--1); font-weight: 400; font-family: var(--f-body); }
-.dates { font-family: var(--f-mono); font-size: 0.8rem; color: var(--muted); white-space: nowrap; font-variant-numeric: tabular-nums; }
+.dates { font-family: var(--f-mono); font-size: clamp(0.875rem, 0.8rem + 0.35vw, 1rem); color: var(--muted); white-space: nowrap; font-variant-numeric: tabular-nums; }
 .company-head .dates { color: var(--accent-ink); background: var(--accent-soft); padding: 0.15rem 0.55rem; border-radius: 5px; }
 .roles { list-style: none; margin: 0; padding: 0; border-left: 2px solid var(--line); display: grid; gap: 1.75rem; margin-left: 0.3rem; }
 .role { position: relative; padding-left: 1.5rem; display: grid; gap: 0.6rem; min-width: 0; }
@@ -231,7 +231,7 @@ main section { padding-block: 3.5rem 0; display: grid; gap: 1.75rem; scroll-marg
 .certs { list-style: none; margin: 0.8rem 0 0; padding: 0; display: grid; }
 .certs li { display: grid; grid-template-columns: 3.2rem minmax(0, 1fr); gap: 0.75rem; padding-block: 0.55rem; border-bottom: 1px dashed var(--line); font-size: var(--step--1); }
 .certs li:last-child { border-bottom: 0; }
-.certs .yr { font-family: var(--f-mono); color: var(--accent-ink); font-variant-numeric: tabular-nums; }
+.certs .yr { font-family: var(--f-mono); font-size: clamp(0.875rem, 0.8rem + 0.35vw, 1rem); color: var(--accent-ink); font-variant-numeric: tabular-nums; }
 .certs .org { color: var(--muted); }
 
 /* Built with Claude */
