@@ -223,6 +223,7 @@ main section { padding-block: 3.5rem 0; display: grid; gap: 1.75rem; scroll-marg
 
 /* Education & certs */
 .edu { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.7fr); gap: 1rem; }
+.edu-side { display: grid; gap: 1rem; align-content: start; min-width: 0; }
 .edu-card { display: grid; gap: 0.4rem; align-content: start; background: var(--navy); color: var(--on-navy); border-radius: 14px; padding: 1.6rem; }
 .edu-card .label { color: var(--signal); }
 .edu-card h3 { font-size: var(--step-1); font-weight: 700; }
@@ -482,10 +483,18 @@ footer .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; g
   <section id="education" aria-labelledby="h-edu">
     <div class="sec-head"><span class="label">Credentials</span><h2 id="h-edu">Education and certifications</h2></div>
     <div class="edu">
-      <div class="edu-card">
-        <span class="label">Degree</span>
-        <h3>BS, Computer Information Systems</h3>
-        <p>Missouri State University, Springfield, MO</p>
+      <div class="edu-side">
+        <div class="edu-card">
+          <span class="label">Degree</span>
+          <h3>BS, Computer Information Systems</h3>
+          <p>Missouri State University, Springfield, MO</p>
+        </div>
+        <div class="cert-box">
+          <span class="label">Professional development</span>
+          <ul class="certs">
+            <li><span class="yr">2026</span><span>AI Orchestrator Program <span class="org">· Outskill (in progress, completing Dec 2026)</span></span></li>
+          </ul>
+        </div>
       </div>
       <div class="cert-box">
         <span class="label">Certifications and continuing education</span>
