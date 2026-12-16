@@ -133,6 +133,9 @@ h1 .last { color: var(--signal); }
   padding: 0.5rem 1rem; border-radius: 8px; background: var(--signal); color: #1a1204;
 }
 .contact .btn:hover { background: color-mix(in srgb, var(--signal) 85%, #fff); }
+.contact .btn.ghost { background: transparent; color: var(--on-navy); border: 1px solid color-mix(in srgb, var(--on-navy) 35%, transparent); }
+.contact .btn.ghost:hover { background: color-mix(in srgb, var(--on-navy) 10%, transparent); }
+.built .contact { margin-top: 1rem; }
 .copy {
   font: inherit; font-size: 0.72rem; font-family: var(--f-mono); cursor: pointer;
   border: 1px solid color-mix(in srgb, var(--on-navy) 25%, transparent); background: transparent; color: var(--on-navy-muted);
@@ -281,7 +284,8 @@ footer .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; g
       <div class="creds" aria-label="Certifications"><span>CSPO</span><span>ITIL</span><span>CSM</span><span>PMP</span></div>
       <p class="tagline">Global IT leader and change agent. I keep critical systems <strong>stable, automated and resilient</strong> across financial services and enterprise technology.</p>
       <div class="contact">
-        <a class="btn" href="https://www.linkedin.com/in/steven-carter-pmp/" target="_blank" rel="noopener">Connect on LinkedIn ↗</a>
+        <a class="btn" href="mailto:Stevencarter4579@gmail.com?subject=Opportunity%20for%20Steven%20Carter">Contact me</a>
+        <a class="btn ghost" href="https://www.linkedin.com/in/steven-carter-pmp/" target="_blank" rel="noopener">Connect on LinkedIn ↗</a>
         <span class="pill"><span id="email">Stevencarter4579@gmail.com</span><button class="copy" type="button" id="copy-email" aria-label="Copy email address">copy</button></span>
         <span class="pill">Winchester, CA</span>
       </div>
@@ -308,6 +312,7 @@ footer .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; g
     <a href="#skills">Skills</a>
     <a href="#education">Education</a>
     <a href="#built-with-claude">Built with Claude</a>
+    <a href="#contact">Contact</a>
   </div>
 </nav>
 
@@ -545,6 +550,18 @@ footer .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; g
           <li><span class="yr">2025</span><span>PMI PMP Bootcamp <span class="org">· EduHubSpot</span></span></li>
           <li><span class="yr">2025</span><span>Member, Project Management Institute</span></li>
         </ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="built" id="contact" aria-labelledby="h-contact">
+    <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg></div>
+    <div>
+      <h2 id="h-contact">Let's talk</h2>
+      <p>I'm open to IT operations, project management and Scrum leadership roles, and to helping small businesses put AI to work. The quickest way to reach me is by email.</p>
+      <div class="contact">
+        <a class="btn" href="mailto:Stevencarter4579@gmail.com?subject=Opportunity%20for%20Steven%20Carter">Contact me</a>
+        <a class="btn ghost" href="https://www.linkedin.com/in/steven-carter-pmp/" target="_blank" rel="noopener">Connect on LinkedIn ↗</a>
       </div>
     </div>
   </section>
