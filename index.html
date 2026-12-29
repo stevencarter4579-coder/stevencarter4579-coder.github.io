@@ -217,6 +217,10 @@ main section { padding-block: 3.5rem 0; display: grid; gap: 1.75rem; scroll-marg
 .role ul ul { margin-top: 0.45rem; color: var(--muted); }
 .role li::marker { color: var(--accent); }
 
+.clip { margin: 0.4rem 0 0; display: grid; gap: 0.5rem; max-width: 640px; }
+.clip video { display: block; width: 100%; height: auto; aspect-ratio: 16 / 9; border-radius: 10px; background: var(--navy); }
+.clip figcaption { font-size: var(--step--1); color: var(--muted); }
+
 /* Skills */
 .skills { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1rem; }
 .skill-group { display: grid; gap: 0.75rem; align-content: start; background: var(--surface); border: 1px solid var(--line); border-radius: 12px; padding: 1.2rem; }
@@ -457,8 +461,17 @@ footer .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; g
         <li class="role">
           <div class="role-head"><h4>AI Video Editing with Claude, Kling and ElevenLabs</h4><span class="dates">Personal project</span></div>
           <ul>
-            <li>Use Claude to plan shots and write prompts, Kling AI to generate and edit the video, and ElevenLabs to create the voices.</li>
+            <li>Produced "Barkley and the Giant", a seven-and-a-half-minute animated story of David and Goliath told by a talking dog, from script to finished video.</li>
+            <li>Worked with Claude on the script, a 110-shot plan, the credit budget and the Python tools that time the pictures, mouth movements, music and sound effects. Generated the pictures and animated clips in Kling AI.</li>
+            <li>Compared AI voices from ElevenLabs and Kokoro, then recorded all 110 lines of narration with Kokoro.</li>
+            <li>A second story, Noah's Ark, is in production.</li>
           </ul>
+          <figure class="clip">
+            <video controls preload="none" playsinline width="1280" height="720" poster="barkley-opening.jpg" aria-label="Opening of Barkley and the Giant, in which Barkley the dog introduces himself and the story">
+              <source src="barkley-opening.mp4" type="video/mp4">
+            </video>
+            <figcaption>The opening of "Barkley and the Giant" (39 seconds). Music: "Carefree" by Kevin MacLeod (<a href="https://incompetech.com" target="_blank" rel="noopener">incompetech.com</a>), licensed under <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">CC BY 4.0</a>, shortened and mixed with voice and sound effects.</figcaption>
+          </figure>
         </li>
       </ol>
       <div class="chips">
